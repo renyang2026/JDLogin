@@ -31,6 +31,7 @@ class JDLogin:
         username=self.driver.find_element(By.ID,'loginname')
         username.send_keys(user_name)
 
+
     def input_pwd(self, jd_pwd):
         pwd = self.driver.find_element(By.ID, 'nloginpwd')
         pwd.send_keys(jd_pwd)
